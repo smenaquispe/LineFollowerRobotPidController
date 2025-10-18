@@ -1,0 +1,80 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puckGroundSensors.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.09949941568357812 0.12046160469875572 0.9877190228359617 1.3929479558202091
+  position -1.3423037252494052 -4.827108533251075 0.9971995438369894
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 4 4
+  floorAppearance PBRAppearance {
+    roughness 1
+    roughnessMap ImageTexture {
+      url [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/parquetry/chequered_parquetry_roughness.jpg"
+      ]
+    }
+    metalness 0
+    normalMap ImageTexture {
+      url [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/parquetry/chequered_parquetry_normal.jpg"
+      ]
+    }
+    occlusionMap ImageTexture {
+      url [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/parquetry/chequered_parquetry_occlusion.jpg"
+      ]
+    }
+  }
+}
+E-puck {
+  hidden position_0_0 2531.1973662603828
+  hidden position_0_1 2417.3484607134837
+  hidden linearVelocity_0 -0.06100971633762489 -0.025366830937860445 -3.0328277343696598e-05
+  hidden angularVelocity_0 8.526546835422493e-05 0.00093559017756169 0.0019315209402107625
+  hidden rotation_1 0 0.9999999999999999 0 5.356872774188987
+  hidden linearVelocity_1 -0.0613079568819936 -0.02456375207175056 4.0861673612265035e-05
+  hidden angularVelocity_1 1.2281878997449933 -3.0653818837682167 -0.02071850540847875
+  hidden rotation_2 0 1 0 4.605302756522539
+  hidden linearVelocity_2 -0.06141144964943917 -0.026461794204905947 5.315907147732208e-05
+  hidden angularVelocity_2 1.807736396996925 -4.33446883825443 0.03679126385952003
+  translation -0.44519319930642043 -0.1578542126072245 -0.00011622735394441544
+  rotation -6.35591247126669e-05 0.0003018837443962948 0.9999999524132203 -2.7476573657498484
+  controller "line_follower_cpp"
+  groundSensorsSlot [
+    E-puckGroundSensors {
+    }
+  ]
+}
+Solid {
+  translation 0 0 0.001
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.05 0.05 0.05
+          shininess 0.05
+          specularColor 0.05 0.05 0.05
+        }
+        texture ImageTexture {
+        }
+      }
+      geometry Mesh {
+        url [
+          "../../../Downloads/Track.obj"
+        ]
+      }
+    }
+  ]
+}
