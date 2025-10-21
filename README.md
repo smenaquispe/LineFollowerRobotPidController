@@ -348,6 +348,8 @@ Contiene la configuración completa del entorno de simulación incluyendo:
 ### Visualización de Resultados
 
 ![Demostración del sistema en funcionamiento](image.png)
+<img width="1034" height="659" alt="image" src="https://github.com/user-attachments/assets/0dcfcc8d-ba29-4829-ba43-7bcb9e723eb3" />
+
 
 _El robot seguidor de línea navegando exitosamente por la pista de pruebas_
 
